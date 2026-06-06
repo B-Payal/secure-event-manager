@@ -156,7 +156,7 @@ Used authorization flags returned by the backend:
 * `isInvited`
 * `isCreator`
 
-Implemented conditional rendering:
+Implementation of conditional rendering:
 
 * RSVP button shown only to invited users who have not already RSVPed.
 * Delete button shown only to event creators.
